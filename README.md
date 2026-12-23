@@ -1,8 +1,11 @@
 # countdown
 
-Student deadline and exam board with progress bars, printable view and JSON export.
+A calm countdown to the exams, deadlines and trips that matter. Add a title and a date
+and see the days left, soonest first, with a bar that fills over the last 30 days.
+Dates are saved in your browser's `localStorage` and never leave it.
 
-Status: **scaffold** (0.0.1). The v0.1 feature lands via pull request.
+Status: **0.1.0**. Items can be added but not yet edited or deleted. A printable view and
+JSON export are planned, not built.
 
 ## Run it
 
@@ -23,5 +26,7 @@ npm run verify     # typecheck, lint, build, test
 
 ## Changelog
 
+- 0.1.0: add exams, deadlines and trips, see days left with progress bars, and keep them
+  across reloads.
 - 0.0.1: repository scaffold (Vite, React 19, TypeScript, Vitest, ESLint, `verify`
   gate, offline and palette guardrail tests).
